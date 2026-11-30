@@ -49,8 +49,8 @@
     "temporal": {
       "interval": [
         [
-          "2026-10-21T00:00:00Z",
-          "2026-10-21T00:00:00Z"
+          "2026-11-18T00:00:00Z",
+          "2026-11-18T00:00:00Z"
         ]
       ]
     }
@@ -161,7 +161,7 @@
       "type": "STRUCT(xmin DOUBLE, xmax DOUBLE, ymin DOUBLE, ymax DOUBLE)"
     }
   ],
-  "table:row_count": 18473,
+  "table:row_count": 18489,
   "pmtiles:layers": [
     "segment"
   ],
@@ -204,9 +204,9 @@
     },
     {
       "rel": "canonical",
-      "href": "https://stac.overturemaps.org/2026-10-21.0/transportation/segment/collection.json",
+      "href": "https://stac.overturemaps.org/2026-11-18.0/transportation/segment/collection.json",
       "type": "application/json",
-      "title": "Overture STAC, publicación 2026-10-21.0"
+      "title": "Overture STAC, publicación 2026-11-18.0"
     },
     {
       "rel": "derived_from",
@@ -216,7 +216,7 @@
     },
     {
       "rel": "pmtiles",
-      "href": "https://overturemaps-extras-us-west-2.s3.us-west-2.amazonaws.com/tiles/2026-10-21.0/transportation.pmtiles",
+      "href": "https://overturemaps-extras-us-west-2.s3.us-west-2.amazonaws.com/tiles/2026-11-18.0/transportation.pmtiles",
       "type": "application/vnd.pmtiles",
       "title": "Teselas vectoriales de Overture (transportation)",
       "pmtiles:layers": [
@@ -244,7 +244,7 @@
   ],
   "assets": {
     "visual": {
-      "href": "https://overturemaps-extras-us-west-2.s3.us-west-2.amazonaws.com/tiles/2026-10-21.0/transportation.pmtiles",
+      "href": "https://overturemaps-extras-us-west-2.s3.us-west-2.amazonaws.com/tiles/2026-11-18.0/transportation.pmtiles",
       "type": "application/vnd.pmtiles",
       "roles": [
         "visual",
@@ -273,7 +273,7 @@
       "title": "Por defecto, con máscara del partido",
       "description": "Las capas del estilo por defecto de overture-portolan sobre las PMTiles de esta publicación, con una máscara que cubre todo lo que queda fuera del partido.",
       "file:size": 48219,
-      "file:checksum": "12207e35549cc70c5158c4a3a11b79fa59935aef568c706b536f09c24a0c84d213f6"
+      "file:checksum": "12208f353d6515d4aee96e28dd3ced642ce41b111492e3a088cc0035b2bbd2d11cbc"
     },
     "thumbnail": {
       "href": "./segmentos_overture.thumb.jpg",
@@ -288,7 +288,7 @@
     }
   },
   "pergamino:virtual": {
-    "overture_release": "2026-10-21.0",
+    "overture_release": "2026-11-18.0",
     "resolved_via": "overture-portolan",
     "geometry_types": [
       "LINESTRING"
@@ -296,19 +296,19 @@
     "view": "segmentos",
     "upstream_parts": {
       "00008": [
-        -86.001076,
+        -83.846687,
         -79.815002,
-        -52.766609,
-        -33.010746
+        -52.689034,
+        -32.724003
       ],
       "00009": [
         -80.108696,
         -33.923557,
-        -52.217999,
+        -52.184444,
         -24.36561
       ]
     },
     "recipe": "https://data.source.coop/nlebovits/pergamino-ide/vialidad/segmentos_overture/segmentos_overture.ddb"
   },
-  "updated": "2026-11-20T12:59:05Z"
+  "updated": "2026-11-30T19:53:05Z"
 }

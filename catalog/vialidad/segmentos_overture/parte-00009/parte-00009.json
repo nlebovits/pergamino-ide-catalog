@@ -847,13 +847,13 @@
   ],
   "properties": {
     "title": "Parte 00009",
-    "datetime": "2026-10-21T00:00:00Z",
+    "datetime": "2026-11-18T00:00:00Z",
     "table:row_count": 0,
-    "processing:lineage": "Filas de la parte 00009 de transportation/segment, release 2026-10-21.0 de Overture, que caen dentro del partido de Pergamino. La expresión del recurso data hace el recorte al leer.",
+    "processing:lineage": "Filas de la parte 00009 de transportation/segment, release 2026-11-18.0 de Overture, que caen dentro del partido de Pergamino. La expresión del recurso data hace el recorte al leer.",
     "pergamino:upstream_bbox": [
       -80.108696,
       -33.923557,
-      -52.217999,
+      -52.184444,
       -24.36561
     ]
   },
@@ -879,21 +879,21 @@
   ],
   "assets": {
     "data": {
-      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=transportation/type=segment/part-00009-9df14166-5193-5330-b1aa-f417ac8ab681-c000.zstd.parquet",
+      "href": "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00009-6a9845b7-297a-52fb-9ec2-762f3f8f66ac-c000.zstd.parquet",
       "type": "application/vnd.apache.parquet",
       "roles": [
         "data",
         "external"
       ],
       "title": "GeoParquet, parte 00009 (externa)",
-      "description": "Archivo de la publicación 2026-10-21.0 de Overture Maps. Cubre una región mayor que el partido; la expresión de procesamiento lee solo lo que cae dentro.",
+      "description": "Archivo de la publicación 2026-11-18.0 de Overture Maps. Cubre una región mayor que el partido; la expresión de procesamiento lee solo lo que cae dentro.",
       "processing:expression": {
         "format": "duckdb-sql",
-        "expression": "SELECT o.*\nFROM read_parquet('https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-10-21.0/theme=transportation/type=segment/part-00009-9df14166-5193-5330-b1aa-f417ac8ab681-c000.zstd.parquet', hive_partitioning = false) AS o,\n     (SELECT geometry AS partido FROM read_parquet('https://data.source.coop/nlebovits/pergamino-ide/limites/partido_pergamino/partido_pergamino.parquet')) AS p\nWHERE o.bbox.xmin <= -60.13879236 AND o.bbox.xmax >= -60.94404785 AND o.bbox.ymin <= -33.54021703 AND o.bbox.ymax >= -34.17655855\n  AND ST_Intersects(o.geometry, p.partido)"
+        "expression": "SELECT o.*\nFROM read_parquet('https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/release/2026-11-18.0/theme=transportation/type=segment/part-00009-6a9845b7-297a-52fb-9ec2-762f3f8f66ac-c000.zstd.parquet', hive_partitioning = false) AS o,\n     (SELECT geometry AS partido FROM read_parquet('https://data.source.coop/nlebovits/pergamino-ide/limites/partido_pergamino/partido_pergamino.parquet')) AS p\nWHERE o.bbox.xmin <= -60.13879236 AND o.bbox.xmax >= -60.94404785 AND o.bbox.ymin <= -33.54021703 AND o.bbox.ymax >= -34.17655855\n  AND ST_Intersects(o.geometry, p.partido)"
       },
       "alternate": {
         "s3": {
-          "href": "s3://overturemaps-us-west-2/release/2026-10-21.0/theme=transportation/type=segment/part-00009-9df14166-5193-5330-b1aa-f417ac8ab681-c000.zstd.parquet",
+          "href": "s3://overturemaps-us-west-2/release/2026-11-18.0/theme=transportation/type=segment/part-00009-6a9845b7-297a-52fb-9ec2-762f3f8f66ac-c000.zstd.parquet",
           "title": "S3, us-west-2, sin credenciales"
         }
       }
