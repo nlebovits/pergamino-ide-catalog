@@ -1,8 +1,8 @@
+# pergamino-ide-catalog
 
-## This Repository
-
-A template for a git-backed Portolan catalog. Repositories created from it
-inherit everything here, so a mistake in this file propagates.
+Metadata and tooling for the IDE Pergamino catalog, a mirror of
+geonode.pergamino.gob.ar published at
+https://data.source.coop/nlebovits/pergamino-ide/catalog.json.
 
 ### The publish boundary
 
@@ -31,10 +31,7 @@ Every claim in a `catalog/**/AGENTS.md` is either quoted from a source or
 measured from the data. An invented join key or column name produces a
 confident wrong answer that nothing downstream catches.
 
-### Do not settle open questions by default
+### The links back to this repository
 
-How a catalog points back at its own repository is unresolved. Three
-encodings exist in the wild and this template ships none of them, because a
-default here would manufacture the appearance of consensus across every
-downstream repository. See
-[portolan-spec#145](https://github.com/portolan-sdi/portolan-spec/issues/145).
+`catalog/catalog.json` has a `vcs` link and an `issues` link. Keep both
+hrefs absolute, because a relative href resolves against the public base URL.
