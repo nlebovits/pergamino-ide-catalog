@@ -40,6 +40,9 @@ concurrency:
 env:
   # chiitiler renders thumbnails. Pinned to a commit, as it has no release.
   CHIITILER_COMMIT: cad89c68ad9e5f1848eab06bb20f10394cdc2c32
+  # The refresh hooks print without flushing. Unbuffered output keeps their
+  # lines in the log when a step is cancelled.
+  PYTHONUNBUFFERED: "1"
 
 jobs:
   refresh:
